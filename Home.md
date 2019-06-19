@@ -4,8 +4,8 @@ Welcome to the Anion wiki!
 2. jyothsna 
    ==== 
 # Reviewed by  
- * Manasa  
- * Jhansi
+ - * Manasa  
+ - * Jhansi
 
 this is a test page in **wiki** using,  
   markdown language
