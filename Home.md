@@ -1,8 +1,10 @@
 Welcome to the Anion wiki!  
 ## Designed by
 1. venkat
+    creator
 2. jyothsna 
    ==== 
+    designer
 # Reviewed by  
   -  Manasa  
   -  Jhansi
