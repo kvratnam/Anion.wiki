@@ -29,3 +29,5 @@ Welcome to the Anion wiki!
 3.  Close the `file`.
 
 My newly created website is[funtastic kids](http://www.funtastickids.in)
+
+My favorite search engine is [Duck Duck Go](https://duckduckgo.com "The best search engine for privacy").
