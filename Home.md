@@ -19,3 +19,10 @@ Welcome to the Anion wiki!
         </html>
 
 3. Update the title to match the name
+
+1.  Open the file containing the Linux mascot.
+2.  Marvel at its beauty.
+
+    ![Tux, the Linux mascot](/assets/images/tux.png)
+
+3.  Close the file.
