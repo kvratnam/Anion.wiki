@@ -13,7 +13,7 @@ Welcome to the Anion wiki!
 2. Find the following code block on line21:  
     <html>  
         <head>  
-               <title>Test</title>  
+                <title>Test</title>  
         </head>  
     <heml>  
 3. Update the title to match the name of Your website.
