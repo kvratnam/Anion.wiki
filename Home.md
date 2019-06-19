@@ -1,7 +1,7 @@
 Welcome to the Anion wiki!  
-Designed by
+## Designed by
 1. venkat
 2. jyothsna  
-Reviewed by  
+# Reviewed by  
  * Manasa  
  * Jhansi
