@@ -1,7 +1,7 @@
 Welcome to the Anion wiki!  
 ## Designed by
 1. venkat  
-    creator
+          creator
 2. jyothsna 
    ==== 
 
