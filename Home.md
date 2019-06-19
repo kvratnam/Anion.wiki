@@ -14,7 +14,8 @@ Welcome to the Anion wiki!
 
         <html>
           <head>
-            <title>Test</title>
+            <title>Testing</title>
           </head>
+        </html>
 
-3.  Update the title to match the name of your website.
+3. Update the title to match the name
